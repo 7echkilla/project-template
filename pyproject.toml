@@ -6,11 +6,11 @@ requires-python = ">=3.12"
 
 [dependency-groups]
 dev = [
-    "copier>=9.4",
+    "copier>=9.19.3",
     "pre-commit>=4",
     "ninja>=1.13",  # CMake generator for C renders; keeps the tests free of system installs
     "pytest>=9.2.0",
-    "pyyaml>=6.0.4",
+    "pyyaml>=6.0.5",
 ]
 
 [tool.uv]

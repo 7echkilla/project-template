@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.2](https://github.com/7echkilla/project-template/compare/v0.2.1...v0.2.2) (2027-01-01)
+
+
+### Bug Fixes
+
+* update pre-commit hooks for generated projects ([#25](https://github.com/7echkilla/project-template/issues/25)) ([8e5d451](https://github.com/7echkilla/project-template/commit/8e5d4516e6fd176cb58a3671d77a24fa07d2eeed))
+
 ## [0.2.1](https://github.com/7echkilla/project-template/compare/v0.2.0...v0.2.1) (2026-12-24)
 
 

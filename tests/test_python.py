@@ -46,6 +46,15 @@ def test_package_name_derived_from_slug(render):
     assert (project / "tests/test_my_tool.py").is_file()
 
 
+def test_custom_package_name_builds(render):
+    # An import name that isn't the slug with underscores (linux-probe → probe): the build
+    # backend must be told where the module is, or uv sync fails.
+    project = render(project_name="Linux Probe", package_name="probe", **PYTHON)
+    assert (project / "src/probe/__init__.py").is_file()
+    assert_ok(["uv", "sync", "--locked"], project)
+    assert_ok(["uv", "run", "pytest"], project)
+
+
 def test_dependabot_tracks_uv(render):
     project = render(profile="project", **PYTHON)
     config = yaml.safe_load((project / ".github/dependabot.yml").read_text())

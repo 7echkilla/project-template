@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.3](https://github.com/7echkilla/project-template/compare/v0.2.2...v0.2.3) (2027-01-01)
+
+
+### Bug Fixes
+
+* build projects whose package name differs from the slug ([#28](https://github.com/7echkilla/project-template/issues/28)) ([6752d6c](https://github.com/7echkilla/project-template/commit/6752d6ccb3c18c50e28fda1e9fe4953d6053e526))
+
 ## [0.2.2](https://github.com/7echkilla/project-template/compare/v0.2.1...v0.2.2) (2027-01-01)
 
 
